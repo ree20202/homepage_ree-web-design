@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Specificity Exercise</title>
+        <link rel="stylesheet" href="../assets/specificity.css">
+
+        <style>
+            /*  embedded styles are more specific than external, but less specific than inline  */
+            header {
+                background-color:cadetblue;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1>Specificity</h1>
+
+        <!-- -->
+        <header style="background-color:aquamarine;">
+            Stylesheet Specificity: <br>
+            external < embedded < inline
+        </header>
+
+        <main class="class" id="id">
+            identifier specificity: <br>
+            tag < class < id
+        </main>
+
+        <footer>
+            location specificity: <br>
+            higher < lower
+        </footer>
+        
+    </body>
+</html>

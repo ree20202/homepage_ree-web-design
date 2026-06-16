@@ -1,0 +1,43 @@
+body {
+    background-color:blanchedalmond;
+}
+
+title {
+    text-align:center;
+}
+
+/*  externally declared styles are the least specific  */
+header {
+    margin:40px;
+    padding:20px;
+    border:1px solid;
+}
+
+/*  base tag "main" is the least specific  */
+main {
+    margin:40px;
+    padding:20px;
+    border:1px solid;
+    background-color:chocolate;
+}
+
+.class {
+    background-color:blueviolet;
+}
+
+/*   id is the most specific   */
+#id {
+    background-color:rgb(233, 168, 251);
+}
+
+footer {
+    margin:40px;
+    padding:20px;
+    border:1px solid;
+    background-color:darkorchid;
+}
+
+/*  styles lower in the css document are more specific athan styles declared above  */
+footer {
+    background-color:chartreuse;
+}

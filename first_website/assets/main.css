@@ -1,0 +1,56 @@
+
+/*  body {background-color:...;} changes page color !  */
+body {
+    background-color:crimson;
+    background-image: url("ocean_about_firstwebsite.jpg");
+    background-size: 60px;
+    font-family:cursive;
+}
+
+p {
+    color:mediumblue;
+    background-color:rgb(255, 176, 127);
+    font-size:25px;
+    border:15px ridge rgb(29, 29, 240);
+     /*  margin is for external spacing for elements, and padding is for internal spacing for elements.  */
+    padding:150px;
+    margin: 100px;
+    font-weight:bolder;
+    line-height:30px;
+    letter-spacing:6px;
+    font-style:italic;
+}
+
+audio {
+    border: 60px rgb(100,0,120);
+    padding:50px;
+    box-align:center;
+}
+
+h1 {
+    color:rgb(100,0,120)
+}
+
+
+
+/*  use dots for class, use # for id's  */
+.banner {
+    background-color:rgb(193, 181, 247);
+    font: size 40px;
+    text-align:center;
+}
+
+a {
+    background-color:aqua;
+    text-decoration:wavy
+}
+
+a:hover {
+    background-color:black;
+    color:aliceblue;
+
+}
+
+a:hover {
+    border:ridge;
+}
