@@ -1,0 +1,31 @@
+* {
+    box-sizing:border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    background-color:#fcdb87;
+    padding:20px;
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-content:center;
+    gap:20px;
+
+}
+
+.playlist {
+    background-color: rgb(251, 221, 52);
+    padding: 15px;
+    margin: 20px;
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    display: flex;
+    align-items:flex-start;
+    justify-content:center;
+}

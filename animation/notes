@@ -1,0 +1,7 @@
+animation-name: tester;
+animation-duration: 4s;
+animation-delay: 2s;
+animation-iteration-count: 1;
+animation-timing-function: linear;
+animation-direction: infinite;
+animation-fill-mode: both;

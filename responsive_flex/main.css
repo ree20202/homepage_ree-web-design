@@ -1,0 +1,83 @@
+* {
+    box-sizing:border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    background-color:lightblue;
+    color:darkblue;
+}
+
+.container {
+    max-width: 1100px;
+    /* i centered the container with margin ... */
+    margin: 20px auto;
+}
+
+header, nav, .content, aside, footer {
+    border: 1px solid rgb(75, 190, 248);
+    padding: 20px;
+
+}
+
+header, footer {
+    text-align: center;
+}
+
+main {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+nav, aside {
+    width: 25%;
+
+}
+
+.content {
+    width: 50%;
+}
+
+aside {
+    display: flex;
+    align-items: center;
+}
+
+/* tablet styles */
+@media screen and (max-width:1000px) {
+    body {
+        background-color:cornflowerblue;
+        color:aliceblue;
+    }
+
+    main {
+        flex-wrap: wrap;
+    }
+
+}
+
+nav {
+    width: 100%;
+}
+
+.content, aside {
+    width:calc(50% - 5px);
+}
+
+/* phone styles */
+@media screen and (max-width:600px) {
+    body {
+        background-color:rgb(0, 89, 30);
+        color:rgb(160, 232, 184);
+        font-size: 13px;
+
+    } 
+
+    .content, aside {
+        width: 100%;
+    }
+}

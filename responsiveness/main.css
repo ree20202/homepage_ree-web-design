@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+.responsive {
+    background-color:hotpink;
+    margin: 0 auto;
+    max-width: 800px;
+    padding: 10px;
+
+}
+
+/*  max-width = desktop first, media queries get progressively smaller as we move down the css  
+
+min-width = mobile-first, media queries get progressively larger as we move down the css*/
+
+@media screen and (min-width: 600px) {
+    body {
+        background-color:blue;
+        color:black;
+    }
+
+    .responsive {
+        background-color:chartreuse;
+    }
+}
+
+@media screen and (min-width:900px) {
+    body {
+        background-color:aquamarine;
+        color:aliceblue;
+    }
+
+    .responsive {
+        background-color:darkviolet;
+    }
+}

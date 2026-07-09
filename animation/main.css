@@ -1,0 +1,104 @@
+* {
+    box-sizing:border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    margin:0;
+}
+
+.box {
+    background-color: cadetblue;
+    width: 200px;
+    height: 200px;
+    position: relative;
+
+    /*  in the animation shorthand, the animation delay must be the second declared time value, otherwise order doesn't matter  */
+
+    animation: tester 4s 2s infinite linear alternate both;
+}
+
+
+@keyframes tester {
+    0% {
+        background-color:lightblue;
+        left: 0;
+    }
+    100% {
+        background-color:rgb(1, 140, 187);
+        left: 700px;
+    }
+}
+
+.container {
+    background-color:chartreuse;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.circle {
+    background-color:rgb(52, 102, 1);
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    animation: pulse 2s infinite alternate;
+}
+
+@keyframes pulse {
+    0% {
+        background-color:darkgoldenrod;
+        scale: 1;
+    }
+    100% {
+        background-color:brown;
+        scale: 2;
+    }
+}
+
+.square {
+    background-color:green;
+    width: 100px;
+    height: 100px;
+    animation: spin 4s infinite linear;
+}
+
+@keyframes spin {
+    0% {
+        rotate:0deg;
+    }
+    100% {
+        rotate: 360deg;
+    }
+}
+
+.mover {
+    background-color:rgb(52, 102, 1);
+    width: 100px;
+    height: 40px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    animation: move 3s infinite cubic-bezier(1,0,0,1);
+}
+
+@keyframes move {
+    0% {
+        left: -150px;
+    }
+    20% {
+        rotate: 0deg;
+    }
+    40% {
+        rotate: 180deg;
+    }
+    100% {
+        left: 100vw;
+        rotate: 180deg;
+    }
+}
