@@ -10,9 +10,14 @@
     
     <button onclick="change()">click me...</button>
 
+    <div class="menu">
+        Hello, Children !
+    </div>
+
     <script>
         function change() {
             console.log('it works!');
+            document.querySelector(".CLASS").classList.toggle("NEW-CLASS");
         }
     </script>
 
