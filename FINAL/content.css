@@ -1,0 +1,153 @@
+body {
+    display: flex;
+    background-color:black;
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+
+.text {
+    color:bisque;
+    padding: 5px;
+    text-align: center;
+    width: 270px;
+
+}
+
+.door-body {
+    position: relative;
+    width: 300px;
+    height: 500px;
+    border-radius: 5px;
+    transform-style: preserve-3d;
+    z-index: 1;
+    animation: growDoor 7s ease-in-out forwards;
+}
+
+.door {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: brown;
+    border-radius: 5px;
+    transform-origin: left center;
+    transition: transform 1s ease-in-out;
+}
+
+@keyframes growDoor {
+    from {
+        transform: scale(0.01);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+.door-interior1, .door-interior2 {
+    background: rgb(207, 83, 83);
+    width: 200px;
+    height: 175px;
+    position: absolute;
+    border: 2px solid rgb(136, 24, 24);
+}
+
+.door-interior1 {
+    top: 40px;
+    left: 48px;
+}
+
+.door-interior2 {
+    top: 280px;
+    left: 48px;
+}
+
+.door-knob {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: darkgoldenrod;
+    border-radius: 50%;
+    top: 235px;
+    left: 258px;
+    z-index: 2;
+    cursor: pointer;
+    animation: shake 0.4s 8s infinite;
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(3px);
+    }
+    50% {
+        transform: translateX(-3px);
+    }
+    75% {
+        transform: translateX(3px);
+    }
+}
+
+.text-cover {
+    position: absolute;
+    background: black;
+    width: 250px;
+    height: 40px;
+    top: 20px;
+    left: calc(50% - 125px);
+    animation: slideRight 5s 6s  ease-in-out forwards;
+}
+
+@keyframes slideRight {
+    from {
+        left: calc(50% - 125px);
+    }
+    to {
+        left: calc(100% + 1000px);
+    }
+}
+
+.open-door {
+    position: absolute;
+    width: 300px;
+    height: 500px;
+    top: 75px;
+    left: 0px;
+    z-index: 3;
+    visibility: hidden;
+    transform: perspective(1000px) rotateY(-90deg);
+    transition: visibility 0s 1s, transform 1s ease-in-out;
+    transform-origin: left center;
+}
+
+.open-door-image {
+    width: 100%;
+    top: 500px;
+    object-fit:contain;
+}
+
+.door-body-open {
+    animation: openDoor 1s ease-in-out forwards;
+    transform-origin: left center;
+}
+
+@keyframes door-body-open {
+    from {
+        transform: scale(1) rotateY(0deg);
+    }
+    to {
+        transform: scale(1) rotateY(-180deg);
+    }
+}

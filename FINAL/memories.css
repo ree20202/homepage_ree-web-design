@@ -1,0 +1,20 @@
+body {
+    background: black;
+    margin: 0;
+    padding: 30px;
+    position: relative;
+    min-height: 100vh;
+}
+
+.back-btn {
+    color: rgb(176, 216, 250);
+    background: none;
+    cursor: pointer;
+}
+
+.spread {
+    display: grid;
+}
+
+
+.img-1 { width: 200px; top: 200px; left: 300px; }
